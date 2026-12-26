@@ -1,5 +1,5 @@
 import 'package:base32/base32.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../l10n/app_localizations.dart';
 import '../models/two_factor_account.dart';

@@ -16,7 +16,7 @@ publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 # https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
 # In Windows, build-name is used as the major, minor, and patch parts
 # of the product and file versions while build-number is used as the build suffix.
-version: 1.1.0+0
+version: 1.2.0+0
 
 environment:
   sdk: ^3.12.0
@@ -37,7 +37,7 @@ dependencies:
 
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
-  cupertino_icons: ^1.0.9
+  cupertino_icons: ^2.0.0
   path: ^1.9.1
 
   # 2FA相关依赖
@@ -48,7 +48,7 @@ dependencies:
   # QR Generate
   qr: ^4.0.0
   # 存储
-  flutter_secure_storage: ^10.3.1
+  flutter_secure_storage: ^11.2.0
   # UUID
   uuid: ^4.6.0
   # 备份
@@ -69,6 +69,7 @@ dependencies:
   encrypt: ^5.0.3
   # 图标
   font_awesome_flutter: ^11.0.0
+  material_ui: ^1.13.0
 dev_dependencies:
   flutter_test:
     sdk: flutter
