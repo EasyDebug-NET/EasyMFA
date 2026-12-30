@@ -1,8 +1,8 @@
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:easyauth/main.dart';
-import 'package:easyauth/providers/locale_provider.dart';
+import 'package:easymfa/main.dart';
+import 'package:easymfa/providers/locale_provider.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();

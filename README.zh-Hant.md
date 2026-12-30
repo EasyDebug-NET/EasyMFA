@@ -1,33 +1,42 @@
 <div align="center">
 
-<img src="docs/icon.webp" alt="EasyAuth" width="96" />
+<img src="docs/icon.webp" alt="EasyMFA" width="96" />
 
-# EasyAuth
+# EasyMFA
 
 **開源、離線可用、資料自主的 2FA 身份驗證器**
 
-[官網](https://easyauth.easydebug.net/) · [GitHub](https://github.com/EasyDebug-NET/EasyAuth) · [Gitee](https://gitee.com/EasyDebug-NET/EasyAuth) · [GitCode](https://gitcode.com/EasyDebug-NET/EasyAuth)
+[官網](https://easymfa.easydebug.net/) · [GitHub](https://github.com/EasyDebug-NET/EasyMFA) · [Gitee](https://gitee.com/EasyDebug-NET/EasyMFA) · [GitCode](https://gitcode.com/EasyDebug-NET/EasyMFA)
 
 [简体中文](README.zh.md) · [English](README.md) · [한국어](README.ko.md)
 
 ![License](https://img.shields.io/badge/license-Apache%202.0-blue)
 
-[![GitHub 下載](https://img.shields.io/badge/GitHub-%E4%B8%8B%E8%BC%89-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EasyDebug-NET/EasyAuth/releases/latest)
-[![Gitee 下載](https://img.shields.io/badge/Gitee-%E4%B8%8B%E8%BC%89-C71D23?style=for-the-badge&logo=gitee&logoColor=white)](https://gitee.com/EasyDebug-NET/EasyAuth/releases/latest)
-[![GitCode 下載](https://img.shields.io/badge/GitCode-%E4%B8%8B%E8%BC%89-DA203E?style=for-the-badge&logo=gitcode&logoColor=white)](https://gitcode.com/EasyDebug-NET/EasyAuth/releases)
+[![GitHub 下載](https://img.shields.io/badge/GitHub-%E4%B8%8B%E8%BC%89-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EasyDebug-NET/EasyMFA/releases/latest)
+[![Gitee 下載](https://img.shields.io/badge/Gitee-%E4%B8%8B%E8%BC%89-C71D23?style=for-the-badge&logo=gitee&logoColor=white)](https://gitee.com/EasyDebug-NET/EasyMFA/releases/latest)
+[![GitCode 下載](https://img.shields.io/badge/GitCode-%E4%B8%8B%E8%BC%89-DA203E?style=for-the-badge&logo=gitcode&logoColor=white)](https://gitcode.com/EasyDebug-NET/EasyMFA/releases)
 
 </div>
 
+## 從 EasyAuth 更名
+
+EasyMFA 是 EasyAuth 的新名稱（自 v2.0.0 起）。
+
+1. 在舊版 EasyAuth 中匯出備份（本機檔案或雲端備份），並牢記備份密碼。
+2. 安裝 EasyMFA。**新舊版本可以共存安裝**，安裝 EasyMFA 不會覆蓋 EasyAuth。
+3. 在 EasyMFA 中匯入備份，確認所有驗證碼都能正常產生。
+4. **確認無誤後再解除安裝 EasyAuth。** 若未備份就直接解除安裝，資料將無法找回。
+
 ## 簡介
 
-EasyAuth 是一款開源的本機雙因素認證（2FA）應用，支援 WebDAV 與 S3 雲端備份（堅果雲、七牛雲、AWS S3 等），兼顧資料可控與多端同步。
+EasyMFA（原 EasyAuth）是一款開源的本機雙因素認證（2FA）應用，支援 WebDAV 與 S3 雲端備份（堅果雲、七牛雲、AWS S3 等），兼顧資料可控與多端同步。
 
 以 Flutter 開發。官方安裝包目前僅提供 Android 版本；iOS 與 Windows / macOS / Linux 保留了完整的專案目錄，可自行編譯。生物識別解鎖、防截圖依賴系統介面，僅 Android / iOS 可用。
 
 ## 截圖
 
 <p align="center">
-  <img src="docs/screenshot-light.webp" alt="EasyAuth" width="32%" /> <img src="docs/screenshot-dark.webp" alt="EasyAuth" width="32%" />
+  <img src="docs/screenshot-light.webp" alt="EasyMFA" width="32%" /> <img src="docs/screenshot-dark.webp" alt="EasyMFA" width="32%" />
 </p>
 
 ## 功能特性
@@ -41,9 +50,9 @@ EasyAuth 是一款開源的本機雙因素認證（2FA）應用，支援 WebDAV 
 
 ## 下載安裝
 
-- **Android**：於 [GitHub Releases](https://github.com/EasyDebug-NET/EasyAuth/releases/latest)、[Gitee Releases](https://gitee.com/EasyDebug-NET/EasyAuth/releases/latest) 或 [GitCode Releases](https://gitcode.com/EasyDebug-NET/EasyAuth/releases) 下載
-  - `easyauth-<版本>-release.apk`：通用包，相容所有裝置
-  - `easyauth-<版本>-arm64-v8a-release.apk`、`armeabi-v7a`、`x86_64`：依 CPU 架構拆分，體積更小
+- **Android**：於 [GitHub Releases](https://github.com/EasyDebug-NET/EasyMFA/releases/latest)、[Gitee Releases](https://gitee.com/EasyDebug-NET/EasyMFA/releases/latest) 或 [GitCode Releases](https://gitcode.com/EasyDebug-NET/EasyMFA/releases) 下載
+  - `easymfa-<版本>-release.apk`：通用包，相容所有裝置
+  - `easymfa-<版本>-arm64-v8a-release.apk`、`armeabi-v7a`、`x86_64`：依 CPU 架構拆分，體積更小
   - 每個 APK 都附帶同名 `.sha1` 檔案，可用於校驗下載完整性
 - **其他平台**：iOS、Windows、macOS、Linux 需自行編譯，方法見「構建運行」
 
@@ -60,12 +69,12 @@ EasyAuth 是一款開源的本機雙因素認證（2FA）應用，支援 WebDAV 
 - **備份打包**：archive、path_provider
 - **多語言**：flutter_localizations、intl（ARB 資源，5 種語言）
 
-> 第三方依賴詳見：https://easyauth.easydebug.net/third-party
+> 第三方依賴詳見：https://easymfa.easydebug.net/third-party
 
 ## 專案結構
 
 ```
-EasyAuth/
+EasyMFA/
 ├── lib/
 │   ├── main.dart                    # 應用入口
 │   ├── models/                      # 資料模型：setting、two_factor_account
@@ -131,14 +140,14 @@ python decryption.py backup_20260731_120000.zip -p 你的備份密碼 -o uris.tx
 
 ## 相關連結
 
-- **官網**：https://easyauth.easydebug.net/
-- **GitHub**：https://github.com/EasyDebug-NET/EasyAuth
-- **Gitee**：https://gitee.com/EasyDebug-NET/EasyAuth
-- **GitCode**：https://gitcode.com/EasyDebug-NET/EasyAuth
+- **官網**：https://easymfa.easydebug.net/
+- **GitHub**：https://github.com/EasyDebug-NET/EasyMFA
+- **Gitee**：https://gitee.com/EasyDebug-NET/EasyMFA
+- **GitCode**：https://gitcode.com/EasyDebug-NET/EasyMFA
 ## 微信公眾號
 
 <p align="center">
-  <img src="https://www.easydebug.net/qrcode.webp" alt="EasyAuth 微信公眾號" width="140" />
+  <img src="https://www.easydebug.net/qrcode.webp" alt="EasyMFA 微信公眾號" width="140" />
 </p>
 
-掃碼關注 EasyAuth 微信公眾號。
+掃碼關注 EasyMFA 微信公眾號。

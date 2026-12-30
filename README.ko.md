@@ -1,33 +1,42 @@
 <div align="center">
 
-<img src="docs/icon.webp" alt="EasyAuth" width="96" />
+<img src="docs/icon.webp" alt="EasyMFA" width="96" />
 
-# EasyAuth
+# EasyMFA
 
 **오픈소스 2FA 인증기 — 오프라인 사용 가능, 데이터 자주권, 안전하고 신뢰할 수 있습니다**
 
-[웹사이트](https://easyauth.easydebug.net/) · [GitHub](https://github.com/EasyDebug-NET/EasyAuth) · [Gitee](https://gitee.com/EasyDebug-NET/EasyAuth) · [GitCode](https://gitcode.com/EasyDebug-NET/EasyAuth)
+[웹사이트](https://easymfa.easydebug.net/) · [GitHub](https://github.com/EasyDebug-NET/EasyMFA) · [Gitee](https://gitee.com/EasyDebug-NET/EasyMFA) · [GitCode](https://gitcode.com/EasyDebug-NET/EasyMFA)
 
 [简体中文](README.zh.md) · [繁體中文](README.zh-Hant.md) · [English](README.md)
 
 ![License](https://img.shields.io/badge/license-Apache%202.0-blue)
 
-[![GitHub 다운로드](https://img.shields.io/badge/GitHub-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EasyDebug-NET/EasyAuth/releases/latest)
-[![Gitee 다운로드](https://img.shields.io/badge/Gitee-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-C71D23?style=for-the-badge&logo=gitee&logoColor=white)](https://gitee.com/EasyDebug-NET/EasyAuth/releases/latest)
-[![GitCode 다운로드](https://img.shields.io/badge/GitCode-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-DA203E?style=for-the-badge&logo=gitcode&logoColor=white)](https://gitcode.com/EasyDebug-NET/EasyAuth/releases)
+[![GitHub 다운로드](https://img.shields.io/badge/GitHub-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EasyDebug-NET/EasyMFA/releases/latest)
+[![Gitee 다운로드](https://img.shields.io/badge/Gitee-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-C71D23?style=for-the-badge&logo=gitee&logoColor=white)](https://gitee.com/EasyDebug-NET/EasyMFA/releases/latest)
+[![GitCode 다운로드](https://img.shields.io/badge/GitCode-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-DA203E?style=for-the-badge&logo=gitcode&logoColor=white)](https://gitcode.com/EasyDebug-NET/EasyMFA/releases)
 
 </div>
 
+## EasyAuth에서 이름 변경
+
+EasyMFA는 EasyAuth의 새 이름입니다(v2.0.0부터).
+
+1. 기존 EasyAuth 앱에서 백업(로컬 파일 또는 클라우드 백업)을 내보내고 백업 비밀번호를 기억해 두세요.
+2. EasyMFA를 설치하세요. **두 버전은 함께 설치할 수 있으며**, EasyMFA를 설치해도 EasyAuth가 덮어써지지 않습니다.
+3. EasyMFA에서 백업을 가져온 뒤 모든 인증 코드가 정상적으로 생성되는지 확인하세요.
+4. **확인 후에만 EasyAuth를 제거하세요.** 백업 없이 제거하면 데이터를 복구할 수 없습니다.
+
 ## 소개
 
-EasyAuth는 오픈소스 로컬 2단계 인증(2FA) 앱으로, WebDAV 및 S3 클라우드 백업(坚果云, Qiniu Cloud, AWS S3 등)을 지원하여 데이터 자주권과 다기기 동기화를 모두 만족시킵니다.
+EasyMFA(구 EasyAuth)는 오픈소스 로컬 2단계 인증(2FA) 앱으로, WebDAV 및 S3 클라우드 백업(坚果云, Qiniu Cloud, AWS S3 등)을 지원하여 데이터 자주권과 다기기 동기화를 모두 만족시킵니다.
 
 Flutter로 개발되었습니다. 공식 설치 패키지는 현재 Android 버전만 제공되며, iOS와 Windows / macOS / Linux는 프로젝트 디렉터리가 그대로 유지되어 있어 직접 빌드할 수 있습니다. 생체 인식 잠금 해제와 스크린샷 방지는 시스템 API에 의존하므로 Android / iOS에서만 사용할 수 있습니다.
 
 ## 스크린샷
 
 <p align="center">
-  <img src="docs/screenshot-light.webp" alt="EasyAuth" width="32%" /> <img src="docs/screenshot-dark.webp" alt="EasyAuth" width="32%" />
+  <img src="docs/screenshot-light.webp" alt="EasyMFA" width="32%" /> <img src="docs/screenshot-dark.webp" alt="EasyMFA" width="32%" />
 </p>
 
 ## 주요 기능
@@ -41,9 +50,9 @@ Flutter로 개발되었습니다. 공식 설치 패키지는 현재 Android 버�
 
 ## 다운로드 및 설치
 
-- **Android**: [GitHub Releases](https://github.com/EasyDebug-NET/EasyAuth/releases/latest), [Gitee Releases](https://gitee.com/EasyDebug-NET/EasyAuth/releases/latest) 또는 [GitCode Releases](https://gitcode.com/EasyDebug-NET/EasyAuth/releases)에서 다운로드
-  - `easyauth-<버전>-release.apk`: 모든 기기와 호환되는 통합 패키지
-  - `easyauth-<버전>-arm64-v8a-release.apk`, `armeabi-v7a`, `x86_64`: CPU 아키텍처별 분할 패키지로 용량이 더 작음
+- **Android**: [GitHub Releases](https://github.com/EasyDebug-NET/EasyMFA/releases/latest), [Gitee Releases](https://gitee.com/EasyDebug-NET/EasyMFA/releases/latest) 또는 [GitCode Releases](https://gitcode.com/EasyDebug-NET/EasyMFA/releases)에서 다운로드
+  - `easymfa-<버전>-release.apk`: 모든 기기와 호환되는 통합 패키지
+  - `easymfa-<버전>-arm64-v8a-release.apk`, `armeabi-v7a`, `x86_64`: CPU 아키텍처별 분할 패키지로 용량이 더 작음
   - 모든 APK에는 동일한 이름의 `.sha1` 파일이 함께 제공되어 다운로드 무결성을 검증할 수 있습니다
 - **기타 플랫폼**: iOS, Windows, macOS, Linux는 직접 빌드해야 합니다. 「빌드 및 실행」을 참고하세요
 
@@ -60,12 +69,12 @@ Flutter로 개발되었습니다. 공식 설치 패키지는 현재 Android 버�
 - **백업 패키징**: archive, path_provider
 - **다국어**: flutter_localizations, intl (ARB 리소스, 5개 언어)
 
-> 타사 의존성 상세: https://easyauth.easydebug.net/third-party
+> 타사 의존성 상세: https://easymfa.easydebug.net/third-party
 
 ## 프로젝트 구조
 
 ```
-EasyAuth/
+EasyMFA/
 ├── lib/
 │   ├── main.dart                    # 앱 진입점
 │   ├── models/                      # 데이터 모델: setting, two_factor_account
@@ -131,7 +140,7 @@ python decryption.py backup_20260731_120000.zip -p 백업_비밀번호 -o uris.t
 
 ## 관련 링크
 
-- **웹사이트**: https://easyauth.easydebug.net/
-- **GitHub**: https://github.com/EasyDebug-NET/EasyAuth
-- **Gitee**: https://gitee.com/EasyDebug-NET/EasyAuth
-- **GitCode**: https://gitcode.com/EasyDebug-NET/EasyAuth
+- **웹사이트**: https://easymfa.easydebug.net/
+- **GitHub**: https://github.com/EasyDebug-NET/EasyMFA
+- **Gitee**: https://gitee.com/EasyDebug-NET/EasyMFA
+- **GitCode**: https://gitcode.com/EasyDebug-NET/EasyMFA

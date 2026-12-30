@@ -1,8 +1,8 @@
 {
   "@@locale": "ko",
-  "@@description": "Korean localization for EasyAuth",
+  "@@description": "Korean localization for EasyMFA",
 
-  "appTitle": "EasyAuth",
+  "appTitle": "EasyMFA",
   "settingsTitle": "설정",
   "aboutTitle": "정보",
   "importExportTitle": "가져오기/내보내기",

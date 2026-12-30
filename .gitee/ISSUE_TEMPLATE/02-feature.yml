@@ -1,4 +1,4 @@
-# EasyAuth 的「功能建议」模板 · 中文版（给 Gitee）。
+# EasyMFA 的「功能建议」模板 · 中文版（给 Gitee）。
 # 放仓库**默认分支**的 .gitee/ISSUE_TEMPLATE/ 下。
 # GitHub 侧的英文版见 .github/ISSUE_TEMPLATE/02-feature.yml（两平台模板各自独立，改一份不影响另一份）。
 # Gitee 侧不要放旧式 ISSUE_TEMPLATE*.md 单文件，否则本表单不生效（原因见 01-bug.yml 顶部注释）。
@@ -21,7 +21,7 @@ body:
     attributes:
       label: 你想解决什么问题？
       description: 描述背后的使用场景或困扰，不用先想好方案。
-      placeholder: "我在用 EasyAuth 管理……的时候，经常需要……但现在做不到。"
+      placeholder: "我在用 EasyMFA 管理……的时候，经常需要……但现在做不到。"
     validations:
       required: true
 

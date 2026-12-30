@@ -1,4 +1,4 @@
-# EasyAuth 的「问题反馈」模板 · 中文版（给 Gitee）。
+# EasyMFA 的「问题反馈」模板 · 中文版（给 Gitee）。
 # 放仓库**默认分支**的 .gitee/ISSUE_TEMPLATE/ 下。
 # Gitee 只认这一份；GitHub 只读 .github/ISSUE_TEMPLATE/，那边是英文版。
 # 注意：.gitee/ 下**不要**再放 ISSUE_TEMPLATE.md / ISSUE_TEMPLATE.zh-CN.md 单文件，
@@ -21,7 +21,7 @@ body:
   - type: input
     id: app-version
     attributes:
-      label: EasyAuth 版本
+      label: EasyMFA 版本
       description: App 内「关于」页面可以看到，形如 1.0.0。
       placeholder: "例如：1.0.0"
     validations:

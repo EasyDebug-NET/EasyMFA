@@ -6,8 +6,8 @@
 -keep class kotlin.** { *; }
 -dontwarn kotlin.**
 
-# EasyAuth
--keep class net.easydebug.easyauth.** { *; }
+# EasyMFA
+-keep class net.easydebug.easymfa.** { *; }
 
 # Keep biometric-related classes
 -keep class androidx.biometric.** { *; }

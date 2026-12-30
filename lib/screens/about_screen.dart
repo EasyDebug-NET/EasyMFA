@@ -18,10 +18,10 @@ class _AboutScreenState extends State<AboutScreen> {
   PackageInfo? _packageInfo;
   bool _isLoading = true;
 
-  static const _privacyUrl = 'https://easyauth.easydebug.net/privacy';
-  static const _thirdPartyUrl = 'https://easyauth.easydebug.net/third-party';
-  static const _githubUrl = 'https://github.com/EasyDebug-NET/EasyAuth';
-  static const _giteeUrl = 'https://gitee.com/EasyDebug-NET/EasyAuth';
+  static const _privacyUrl = 'https://easymfa.easydebug.net/privacy';
+  static const _thirdPartyUrl = 'https://easymfa.easydebug.net/third-party';
+  static const _githubUrl = 'https://github.com/EasyDebug-NET/EasyMFA';
+  static const _giteeUrl = 'https://gitee.com/EasyDebug-NET/EasyMFA';
 
   @override
   void initState() {
@@ -105,7 +105,7 @@ class _AboutScreenState extends State<AboutScreen> {
                     ),
                   ),
                   StyleUtils.largeSpacing,
-                  Text('EasyAuth', style: StyleUtils.titleTextStyle(context)),
+                  Text('EasyMFA', style: StyleUtils.titleTextStyle(context)),
                   StyleUtils.smallSpacing,
                   _isLoading
                       ? const CircularProgressIndicator()

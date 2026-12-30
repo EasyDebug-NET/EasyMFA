@@ -1,8 +1,8 @@
 {
   "@@locale": "en",
-  "@@description": "English localization for EasyAuth",
+  "@@description": "English localization for EasyMFA",
 
-  "appTitle": "EasyAuth",
+  "appTitle": "EasyMFA",
   "@appTitle": { "description": "Application title" },
 
   "settingsTitle": "Settings",

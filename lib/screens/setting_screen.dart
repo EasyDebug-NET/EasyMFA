@@ -1250,7 +1250,7 @@ class _BackupConfigDialogState extends State<_BackupConfigDialog> {
 
     _webDavBackupDirController = TextEditingController(
       text: (isWebDavFirstTimeSetup && _config.backupSetting.webDavConfig.backupDir.isEmpty)
-          ? 'EasyAuth'
+          ? 'EasyMFA'
           : _config.backupSetting.webDavConfig.backupDir,
     );
     _webDavUsernameController = TextEditingController(text: _config.backupSetting.webDavConfig.username);
@@ -1268,7 +1268,7 @@ class _BackupConfigDialogState extends State<_BackupConfigDialog> {
 
     _s3BackupDirController = TextEditingController(
       text: (isFirstTimeSetup && _config.backupSetting.s3Config.backupDir.isEmpty)
-          ? 'EasyAuth'
+          ? 'EasyMFA'
           : _config.backupSetting.s3Config.backupDir,
     );
     _s3RegionController = TextEditingController(text: _config.backupSetting.s3Config.region);

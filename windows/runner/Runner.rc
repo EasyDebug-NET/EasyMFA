@@ -90,12 +90,12 @@ BEGIN
         BLOCK "040904e4"
         BEGIN
             VALUE "CompanyName", "net.easydebug" "\0"
-            VALUE "FileDescription", "easyauth" "\0"
+            VALUE "FileDescription", "EasyMFA" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
-            VALUE "InternalName", "easyauth" "\0"
+            VALUE "InternalName", "easymfa" "\0"
             VALUE "LegalCopyright", "Copyright (C) 2026 net.easydebug. All rights reserved." "\0"
-            VALUE "OriginalFilename", "easyauth.exe" "\0"
-            VALUE "ProductName", "easyauth" "\0"
+            VALUE "OriginalFilename", "easymfa.exe" "\0"
+            VALUE "ProductName", "EasyMFA" "\0"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END

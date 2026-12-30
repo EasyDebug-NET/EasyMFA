@@ -1,4 +1,4 @@
-package net.easydebug.easyauth
+package net.easydebug.easymfa
 
 import io.flutter.embedding.android.FlutterFragmentActivity
 

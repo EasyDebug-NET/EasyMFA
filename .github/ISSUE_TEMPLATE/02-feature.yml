@@ -1,4 +1,4 @@
-# EasyAuth feature request form · English (for GitHub).
+# EasyMFA feature request form · English (for GitHub).
 # Lives in the default branch, under .github/ISSUE_TEMPLATE/.
 # The Chinese version for Gitee lives in .gitee/ISSUE_TEMPLATE/02-feature.yml
 #   (the two are independent -- editing one does not affect the other).
@@ -21,7 +21,7 @@ body:
     attributes:
       label: What problem are you trying to solve?
       description: Describe the situation or the annoyance behind it -- no need to design a solution yet.
-      placeholder: "When I use EasyAuth to manage ..., I often need to ... and there's no way to do it."
+      placeholder: "When I use EasyMFA to manage ..., I often need to ... and there's no way to do it."
     validations:
       required: true
 

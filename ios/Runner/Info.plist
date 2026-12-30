@@ -7,7 +7,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
-	<string>EasyAuth</string>
+	<string>EasyMFA</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -15,7 +15,7 @@
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>EasyAuth</string>
+	<string>EasyMFA</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
@@ -68,6 +68,6 @@
 	</array>
 	<!-- 生物识别权限描述 -->
 	<key>NSFaceIDUsageDescription</key>
-	<string>EasyAuth需要使用Face ID或Touch ID来保护您的2FA验证码安全</string>
+	<string>EasyMFA需要使用Face ID或Touch ID来保护您的2FA验证码安全</string>
 </dict>
 </plist>

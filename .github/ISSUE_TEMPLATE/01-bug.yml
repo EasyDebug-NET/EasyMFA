@@ -1,4 +1,4 @@
-# EasyAuth bug report form · English (for GitHub).
+# EasyMFA bug report form · English (for GitHub).
 # Lives in the default branch, under .github/ISSUE_TEMPLATE/.
 # GitHub only reads .github; Gitee reads .gitee/ISSUE_TEMPLATE first and falls back
 #   to .github, so the Chinese version for Gitee lives in .gitee/ISSUE_TEMPLATE/.
@@ -20,7 +20,7 @@ body:
   - type: input
     id: app-version
     attributes:
-      label: EasyAuth version
+      label: EasyMFA version
       description: Shown on the app's About screen, e.g. 1.0.0.
       placeholder: "e.g. 1.0.0"
     validations:

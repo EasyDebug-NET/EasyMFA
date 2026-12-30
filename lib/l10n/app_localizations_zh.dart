@@ -9,7 +9,7 @@ class AppLocalizationsZh extends AppLocalizations {
   AppLocalizationsZh([String locale = 'zh']) : super(locale);
 
   @override
-  String get appTitle => 'EasyAuth';
+  String get appTitle => 'EasyMFA';
 
   @override
   String get settingsTitle => '设置';
@@ -609,7 +609,7 @@ class AppLocalizationsZhHans extends AppLocalizationsZh {
   AppLocalizationsZhHans() : super('zh_Hans');
 
   @override
-  String get appTitle => 'EasyAuth';
+  String get appTitle => 'EasyMFA';
 
   @override
   String get settingsTitle => '设置';
@@ -1209,7 +1209,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   AppLocalizationsZhHant() : super('zh_Hant');
 
   @override
-  String get appTitle => 'EasyAuth';
+  String get appTitle => 'EasyMFA';
 
   @override
   String get settingsTitle => '設定';

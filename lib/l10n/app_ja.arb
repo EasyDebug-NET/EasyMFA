@@ -1,8 +1,8 @@
 {
   "@@locale": "ja",
-  "@@description": "Japanese localization for EasyAuth",
+  "@@description": "Japanese localization for EasyMFA",
 
-  "appTitle": "EasyAuth",
+  "appTitle": "EasyMFA",
   "settingsTitle": "設定",
   "aboutTitle": "概要",
   "importExportTitle": "インポート/エクスポート",

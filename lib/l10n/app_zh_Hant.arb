@@ -1,8 +1,8 @@
 {
   "@@locale": "zh_Hant",
-  "@@description": "Traditional Chinese localization for EasyAuth",
+  "@@description": "Traditional Chinese localization for EasyMFA",
 
-  "appTitle": "EasyAuth",
+  "appTitle": "EasyMFA",
   "settingsTitle": "設定",
   "aboutTitle": "關於",
   "importExportTitle": "匯入/匯出",

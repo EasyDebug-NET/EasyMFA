@@ -1,33 +1,42 @@
 <div align="center">
 
-<img src="docs/icon.webp" alt="EasyAuth" width="96" />
+<img src="docs/icon.webp" alt="EasyMFA" width="96" />
 
-# EasyAuth
+# EasyMFA
 
 **Open-source 2FA authenticator — works offline, data under your control, safe and reliable**
 
-[Website](https://easyauth.easydebug.net/) · [GitHub](https://github.com/EasyDebug-NET/EasyAuth) · [Gitee](https://gitee.com/EasyDebug-NET/EasyAuth) · [GitCode](https://gitcode.com/EasyDebug-NET/EasyAuth)
+[Website](https://easymfa.easydebug.net/) · [GitHub](https://github.com/EasyDebug-NET/EasyMFA) · [Gitee](https://gitee.com/EasyDebug-NET/EasyMFA) · [GitCode](https://gitcode.com/EasyDebug-NET/EasyMFA)
 
 [简体中文](README.zh.md) · [繁體中文](README.zh-Hant.md) · [한국어](README.ko.md)
 
 ![License](https://img.shields.io/badge/license-Apache%202.0-blue)
 
-[![GitHub Download](https://img.shields.io/badge/GitHub-Download-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EasyDebug-NET/EasyAuth/releases/latest)
-[![Gitee Download](https://img.shields.io/badge/Gitee-Download-C71D23?style=for-the-badge&logo=gitee&logoColor=white)](https://gitee.com/EasyDebug-NET/EasyAuth/releases/latest)
-[![GitCode Download](https://img.shields.io/badge/GitCode-Download-DA203E?style=for-the-badge&logo=gitcode&logoColor=white)](https://gitcode.com/EasyDebug-NET/EasyAuth/releases)
+[![GitHub Download](https://img.shields.io/badge/GitHub-Download-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EasyDebug-NET/EasyMFA/releases/latest)
+[![Gitee Download](https://img.shields.io/badge/Gitee-Download-C71D23?style=for-the-badge&logo=gitee&logoColor=white)](https://gitee.com/EasyDebug-NET/EasyMFA/releases/latest)
+[![GitCode Download](https://img.shields.io/badge/GitCode-Download-DA203E?style=for-the-badge&logo=gitcode&logoColor=white)](https://gitcode.com/EasyDebug-NET/EasyMFA/releases)
 
 </div>
 
+## Renamed from EasyAuth
+
+EasyMFA is the new name of EasyAuth (since v2.0.0).
+
+1. In the old EasyAuth app, export a backup (local file or cloud backup) and remember the backup password.
+2. Install EasyMFA. **The two versions can coexist on one device** — installing EasyMFA will not overwrite EasyAuth.
+3. Import the backup into EasyMFA and verify that every code is generated correctly.
+4. **Only uninstall EasyAuth after verification.** If you uninstall without a backup, the data cannot be recovered.
+
 ## Introduction
 
-EasyAuth is an open-source, local two-factor authentication (2FA) app that supports WebDAV and S3 cloud backup (Nutstore, Qiniu Cloud, AWS S3, etc.), balancing data control with multi-device sync.
+EasyMFA (formerly EasyAuth) is an open-source, local two-factor authentication (2FA) app that supports WebDAV and S3 cloud backup (Nutstore, Qiniu Cloud, AWS S3, etc.), balancing data control with multi-device sync.
 
 Built with Flutter. Official packages are currently Android only; the iOS and Windows / macOS / Linux project directories are kept in the repository so you can build them yourself. Biometric unlock and screenshot protection rely on system APIs and are available on Android / iOS only.
 
 ## Screenshots
 
 <p align="center">
-  <img src="docs/screenshot-light.webp" alt="EasyAuth" width="32%" /> <img src="docs/screenshot-dark.webp" alt="EasyAuth" width="32%" />
+  <img src="docs/screenshot-light.webp" alt="EasyMFA" width="32%" /> <img src="docs/screenshot-dark.webp" alt="EasyMFA" width="32%" />
 </p>
 
 ## Features
@@ -41,9 +50,9 @@ Built with Flutter. Official packages are currently Android only; the iOS and Wi
 
 ## Download & Install
 
-- **Android**: download from [GitHub Releases](https://github.com/EasyDebug-NET/EasyAuth/releases/latest), [Gitee Releases](https://gitee.com/EasyDebug-NET/EasyAuth/releases/latest) or [GitCode Releases](https://gitcode.com/EasyDebug-NET/EasyAuth/releases)
-  - `easyauth-<version>-release.apk`: universal package, works on any device
-  - `easyauth-<version>-arm64-v8a-release.apk`, `armeabi-v7a`, `x86_64`: split by CPU architecture, smaller downloads
+- **Android**: download from [GitHub Releases](https://github.com/EasyDebug-NET/EasyMFA/releases/latest), [Gitee Releases](https://gitee.com/EasyDebug-NET/EasyMFA/releases/latest) or [GitCode Releases](https://gitcode.com/EasyDebug-NET/EasyMFA/releases)
+  - `easymfa-<version>-release.apk`: universal package, works on any device
+  - `easymfa-<version>-arm64-v8a-release.apk`, `armeabi-v7a`, `x86_64`: split by CPU architecture, smaller downloads
   - Every APK ships with a matching `.sha1` file so you can verify your download
 - **Other platforms**: iOS, Windows, macOS and Linux must be compiled from source — see "Build & Run"
 
@@ -60,12 +69,12 @@ Built with Flutter. Official packages are currently Android only; the iOS and Wi
 - **Backup packaging**: archive, path_provider
 - **Localization**: flutter_localizations, intl (ARB resources, 5 languages)
 
-> See third-party dependencies: https://easyauth.easydebug.net/third-party
+> See third-party dependencies: https://easymfa.easydebug.net/third-party
 
 ## Project Structure
 
 ```
-EasyAuth/
+EasyMFA/
 ├── lib/
 │   ├── main.dart                    # app entry point
 │   ├── models/                      # data models: setting, two_factor_account
@@ -131,7 +140,7 @@ This project is licensed under the [Apache License 2.0](LICENSE).
 
 ## Links
 
-- **Website**: https://easyauth.easydebug.net/
-- **GitHub**: https://github.com/EasyDebug-NET/EasyAuth
-- **Gitee**: https://gitee.com/EasyDebug-NET/EasyAuth
-- **GitCode**: https://gitcode.com/EasyDebug-NET/EasyAuth
+- **Website**: https://easymfa.easydebug.net/
+- **GitHub**: https://github.com/EasyDebug-NET/EasyMFA
+- **Gitee**: https://gitee.com/EasyDebug-NET/EasyMFA
+- **GitCode**: https://gitcode.com/EasyDebug-NET/EasyMFA

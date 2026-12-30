@@ -104,7 +104,7 @@ abstract class AppLocalizations {
   /// Application title
   ///
   /// In en, this message translates to:
-  /// **'EasyAuth'**
+  /// **'EasyMFA'**
   String get appTitle;
 
   /// Settings screen title
