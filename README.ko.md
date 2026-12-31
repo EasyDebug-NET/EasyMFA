@@ -4,7 +4,7 @@
 
 # EasyMFA
 
-**오픈소스 2FA 인증기 — 오프라인 사용 가능, 데이터 자주권, 안전하고 신뢰할 수 있습니다**
+**오픈소스 다중 요소 인증기 — 오프라인 사용 가능, 데이터 자주권, 안전하고 신뢰할 수 있습니다**
 
 [웹사이트](https://easymfa.easydebug.net/) · [GitHub](https://github.com/EasyDebug-NET/EasyMFA) · [Gitee](https://gitee.com/EasyDebug-NET/EasyMFA) · [GitCode](https://gitcode.com/EasyDebug-NET/EasyMFA)
 
@@ -29,7 +29,7 @@ EasyMFA는 EasyAuth의 새 이름입니다(v2.0.0부터).
 
 ## 소개
 
-EasyMFA(구 EasyAuth)는 오픈소스 로컬 2단계 인증(2FA) 앱으로, WebDAV 및 S3 클라우드 백업(坚果云, Qiniu Cloud, AWS S3 등)을 지원하여 데이터 자주권과 다기기 동기화를 모두 만족시킵니다.
+EasyMFA(구 EasyAuth)는 오픈소스 로컬 다중 요소 인증 앱으로, WebDAV 및 S3 클라우드 백업(坚果云, Qiniu Cloud, AWS S3 등)을 지원하여 데이터 자주권과 다기기 동기화를 모두 만족시킵니다.
 
 Flutter로 개발되었습니다. 공식 설치 패키지는 현재 Android 버전만 제공되며, iOS와 Windows / macOS / Linux는 프로젝트 디렉터리가 그대로 유지되어 있어 직접 빌드할 수 있습니다. 생체 인식 잠금 해제와 스크린샷 방지는 시스템 API에 의존하므로 Android / iOS에서만 사용할 수 있습니다.
 
@@ -41,7 +41,7 @@ Flutter로 개발되었습니다. 공식 설치 패키지는 현재 Android 버�
 
 ## 주요 기능
 
-- **로컬 데이터 저장**: 2FA 비밀 키를 기기의 암호화 영역(Android Keystore / iOS Keychain)에 저장
+- **로컬 데이터 저장**: 다중 요소 인증 비밀 키를 기기의 암호화 영역(Android Keystore / iOS Keychain)에 저장
 - **암호화 클라우드 백업**: WebDAV 및 S3 호환 스토리지를 지원하며 AES-256-GCM 종단간 암호화
 - **Google Authenticator 호환**: otpauth:// 프로토콜 및 마이그레이션 QR 코드 가져오기/내보내기 지원
 - **생체 인식 보호**: 지문 / 얼굴 잠금 해제, 백그라운드 전환 시 자동 잠금

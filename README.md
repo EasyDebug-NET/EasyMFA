@@ -4,7 +4,7 @@
 
 # EasyMFA
 
-**Open-source 2FA authenticator — works offline, data under your control, safe and reliable**
+**Open-source multi-factor authenticator — works offline, data under your control, safe and reliable**
 
 [Website](https://easymfa.easydebug.net/) · [GitHub](https://github.com/EasyDebug-NET/EasyMFA) · [Gitee](https://gitee.com/EasyDebug-NET/EasyMFA) · [GitCode](https://gitcode.com/EasyDebug-NET/EasyMFA)
 
@@ -29,7 +29,7 @@ EasyMFA is the new name of EasyAuth (since v2.0.0).
 
 ## Introduction
 
-EasyMFA (formerly EasyAuth) is an open-source, local two-factor authentication (2FA) app that supports WebDAV and S3 cloud backup (Nutstore, Qiniu Cloud, AWS S3, etc.), balancing data control with multi-device sync.
+EasyMFA (formerly EasyAuth) is an open-source, local multi-factor authentication app that supports WebDAV and S3 cloud backup (Nutstore, Qiniu Cloud, AWS S3, etc.), balancing data control with multi-device sync.
 
 Built with Flutter. Official packages are currently Android only; the iOS and Windows / macOS / Linux project directories are kept in the repository so you can build them yourself. Biometric unlock and screenshot protection rely on system APIs and are available on Android / iOS only.
 
@@ -41,7 +41,7 @@ Built with Flutter. Official packages are currently Android only; the iOS and Wi
 
 ## Features
 
-- **Data stored locally**: 2FA secrets are kept in the device's encrypted storage (Android Keystore / iOS Keychain)
+- **Data stored locally**: multi-factor authentication secrets are kept in the device's encrypted storage (Android Keystore / iOS Keychain)
 - **Encrypted cloud backup**: WebDAV and S3-compatible storage with AES-256-GCM end-to-end encryption
 - **Google Authenticator compatible**: supports the otpauth:// protocol and migration QR import/export
 - **Biometric protection**: fingerprint / face unlock with automatic lock when backgrounded

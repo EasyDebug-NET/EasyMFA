@@ -4,7 +4,7 @@
 
 # EasyMFA
 
-**開源、離線可用、資料自主的 2FA 身份驗證器**
+**開源、離線可用、資料自主的多重身份驗證器**
 
 [官網](https://easymfa.easydebug.net/) · [GitHub](https://github.com/EasyDebug-NET/EasyMFA) · [Gitee](https://gitee.com/EasyDebug-NET/EasyMFA) · [GitCode](https://gitcode.com/EasyDebug-NET/EasyMFA)
 
@@ -29,7 +29,7 @@ EasyMFA 是 EasyAuth 的新名稱（自 v2.0.0 起）。
 
 ## 簡介
 
-EasyMFA（原 EasyAuth）是一款開源的本機雙因素認證（2FA）應用，支援 WebDAV 與 S3 雲端備份（堅果雲、七牛雲、AWS S3 等），兼顧資料可控與多端同步。
+EasyMFA（原 EasyAuth）是一款開源的本機多重身份驗證應用，支援 WebDAV 與 S3 雲端備份（堅果雲、七牛雲、AWS S3 等），兼顧資料可控與多端同步。
 
 以 Flutter 開發。官方安裝包目前僅提供 Android 版本；iOS 與 Windows / macOS / Linux 保留了完整的專案目錄，可自行編譯。生物識別解鎖、防截圖依賴系統介面，僅 Android / iOS 可用。
 
@@ -41,7 +41,7 @@ EasyMFA（原 EasyAuth）是一款開源的本機雙因素認證（2FA）應用�
 
 ## 功能特性
 
-- **資料本機儲存**：2FA 金鑰保存在裝置加密區域（Android Keystore / iOS Keychain）
+- **資料本機儲存**：多重身份驗證金鑰保存在裝置加密區域（Android Keystore / iOS Keychain）
 - **加密雲端備份**：支援 WebDAV 與 S3 相容儲存，AES-256-GCM 端到端加密
 - **相容 Google Authenticator**：支援 otpauth:// 協定與遷移二維碼匯入/匯出
 - **生物識別保護**：指紋 / 面容解鎖，切換背景自動鎖定
